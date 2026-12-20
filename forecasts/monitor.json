@@ -1,21 +1,33 @@
 {
   "status": "ok",
-  "checked_at": "2026-10-07T22:06:20+00:00",
-  "snapshot_data_version": "20261007T000000Z",
+  "checked_at": "2026-12-20T17:59:49+00:00",
+  "snapshot_data_version": "20261220T000000Z",
   "threshold_pct": 10.0,
-  "n_scored": 0,
-  "latest_scored_month": null,
+  "n_scored": 1,
+  "latest_scored_month": "2026-10",
   "pending_months": [
-    "2026-10"
+    "2026-12"
   ],
   "rolling_window_months": 12,
-  "rolling_mape_pct": null,
+  "rolling_mape_pct": 5.052,
   "coverage": {
-    "n": 0,
-    "within_80": null,
-    "within_90": null,
+    "n": 1,
+    "within_80": 0.0,
+    "within_90": 0.0,
     "nominal_80": 0.8,
     "nominal_90": 0.9
   },
-  "scored": []
+  "scored": [
+    {
+      "target_month": "2026-10",
+      "origin": "2026-09",
+      "data_version": "20261007T000000Z",
+      "forecast": 1273.559,
+      "actual": 1212.3165,
+      "pct_error": 5.0517,
+      "abs_pct_error": 5.0517,
+      "in_80": false,
+      "in_90": false
+    }
+  ]
 }
