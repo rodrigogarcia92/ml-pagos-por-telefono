@@ -1,33 +1,33 @@
 {
   "outcome": "forecast",
-  "started_at": "2026-10-07T22:06:14+00:00",
-  "finished_at": "2026-10-07T22:06:20+00:00",
-  "seconds": 6.59,
+  "started_at": "2026-12-20T17:58:49+00:00",
+  "finished_at": "2026-12-20T17:59:49+00:00",
+  "seconds": 60.16,
   "stages": [
     {
       "stage": "fetch",
-      "status": "skipped",
-      "seconds": 0.0
+      "status": "ok",
+      "seconds": 15.33
     },
     {
       "stage": "load",
-      "status": "skipped",
-      "seconds": 0.0
+      "status": "ok",
+      "seconds": 11.57
     },
     {
       "stage": "dbt",
-      "status": "skipped",
-      "seconds": 0.0
+      "status": "ok",
+      "seconds": 27.12
     },
     {
       "stage": "snapshot",
       "status": "ok",
-      "seconds": 5.6
+      "seconds": 5.39
     },
     {
       "stage": "predict",
       "status": "ok",
-      "seconds": 0.97
+      "seconds": 0.73
     },
     {
       "stage": "monitor",
@@ -35,10 +35,10 @@
       "seconds": 0.02
     }
   ],
-  "data_version": "20261007T000000Z",
-  "target_month": "2026-10",
-  "forecast_file": "forecasts/forecast_2026-10_20261007T000000Z.json",
-  "point_forecast": 1273.559,
+  "data_version": "20261220T000000Z",
+  "target_month": "2026-12",
+  "forecast_file": "forecasts/forecast_2026-12_20261220T000000Z.json",
+  "point_forecast": 1339.206,
   "monitor_status": "ok",
   "monitor_exit": 0,
   "error": null
